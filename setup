@@ -1,9 +1,11 @@
 #!/bin/bash
 
 # Move existing files into dotfiles (if they exist)
-mv ~/.bashrc ~/dotfiles/bashrc
-mv ~/.vimrc ~/dotfiles/vimrc
-mv ~/.config/starship.toml ~/dotfiles/starship.toml
+# Do NOT do this if symbolic links are already in place
+
+#mv ~/.bashrc ~/dotfiles/bashrc
+#mv ~/.vimrc ~/dotfiles/vimrc
+#mv ~/.config/starship.toml ~/dotfiles/starship.toml
 
 # Link dotfiles to home directory
 
@@ -12,6 +14,7 @@ mkdir -p ~/.config
 ln -sf ~/dotfiles/bashrc ~/.bashrc
 ln -sf ~/dotfiles/vimrc ~/.vimrc
 ln -sf ~/dotfiles/starship.toml ~/.config/starship.toml
+ln -sf ~/dotfiles/bash_aliases ~/.bash_aliases
 
-echo "Dptfiles linked!"
+echo "Dotfiles linked!"
 
