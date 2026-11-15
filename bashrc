@@ -2,6 +2,15 @@
 # see /usr/share/doc/bash/examples/startup-files (in the package bash-doc)
 # for examples
 
+# These options are added for Kubecraft Kubernetes course, See aliases
+
+source /usr/share/bash-completion/bash_completion
+source <(kubectl completion bash) # set up autocomplete in bash into the current shell, bash-completion package should be installed first.
+complete -o default -F __start_kubectl k
+
+
+# End Kubecraft addon
+
 # If not running interactively, don't do anything
 case $- in
     *i*) ;;
@@ -116,3 +125,7 @@ if ! shopt -oq posix; then
   fi
 fi
 eval "$(starship init bash)"
+
+### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
+export PATH="/home/tom/.rd/bin:$PATH"
+### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
