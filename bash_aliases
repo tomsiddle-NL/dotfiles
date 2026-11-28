@@ -14,3 +14,6 @@ alias dot='cd ~/dotfiles'
 
 # Vim
 alias v='vim'
+
+# Vis
+alias vis='asciiquarium'

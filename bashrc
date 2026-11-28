@@ -126,6 +126,3 @@ if ! shopt -oq posix; then
 fi
 eval "$(starship init bash)"
 
-### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
-export PATH="/home/tom/.rd/bin:$PATH"
-### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
