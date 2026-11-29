@@ -1,0 +1,8 @@
+[user]
+	email = tom@siddle.nl
+	name = Tom
+[init]
+  defaultBranch = main
+[push]
+  autoSetupRemote = true
+
