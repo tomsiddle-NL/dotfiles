@@ -7,6 +7,8 @@
 source /usr/share/bash-completion/bash_completion
 source <(kubectl completion bash) # set up autocomplete in bash into the current shell, bash-completion package should be installed first.
 complete -o default -F __start_kubectl k
+export EDITOR="vim" # set $EDITOR as environment variable
+
 
 
 # End Kubecraft addon
