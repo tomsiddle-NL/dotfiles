@@ -128,3 +128,6 @@ if ! shopt -oq posix; then
 fi
 eval "$(starship init bash)"
 
+
+# Created by `pipx` on 2026-12-05 10:11:24
+export PATH="$PATH:/home/tom/.local/bin"

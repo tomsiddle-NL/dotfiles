@@ -2,7 +2,7 @@
 
 # Kubernetes
 alias k='kubectl'
-export EDITOR="vim" # set $EDITOR as environment variable 
+alias kgp='kubectl get pods'
 
 # Git
 alias gc='git clone'
